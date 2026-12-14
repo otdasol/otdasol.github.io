@@ -27,6 +27,9 @@ img{max-width:100%;display:block}
 .sec h2{font-size:clamp(26px,3.3vw,36px);font-weight:800;max-width:22em}
 .sec .lead{margin-top:14px;color:var(--muted);max-width:36em;font-size:17.5px}
 .sample{margin-top:10px;font-size:12.5px;color:var(--muted)}
+.nb{white-space:nowrap}
+.sec-head>span{display:flex;align-items:center;gap:6px;min-width:0}
+.slogan,.punch,.facline span,.numline,.sol{text-wrap:balance}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -210,7 +213,7 @@ img{max-width:100%;display:block}
         <div class="cyc-head"><i class="big" style="font-style:normal">4</i><b>좋아지는 평판과 광고비 절감</b><span>환자의 입소문이 다음 환자를 데려옵니다</span></div>
         <div class="duo">
           <figure><div class="tile"><b>35.5%</b><span>재활병원을 고른 경로 1위는 '추천'</span></div><figcaption>추천이 환자를 데려오고</figcaption></figure>
-          <figure><div class="tile dark"><b>69%</b><span>병원 소식을 듣는 경로 1위는 가족·지인</span></div><figcaption>소개에는 광고비가 들지 않습니다</figcaption></figure>
+          <figure><div class="tile dark"><b>69%</b><span>병원 소식을 듣는 경로 1위는 <span class="nb">가족·지인</span></span></div><figcaption>소개에는 광고비가 들지 않습니다</figcaption></figure>
         </div>
       </a>
     </div>
@@ -337,6 +340,7 @@ img{max-width:100%;display:block}
 .cal i{aspect-ratio:1;border-radius:6px;background:#38BDF8}
 .path p{margin-top:auto;padding-top:16px;font-size:17px;font-weight:800;color:#fff}
 @media (max-width:900px){.paths,.nums{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:820px){.deep .phones .phone{aspect-ratio:3/4}.deep .phones .phone img{width:100%;height:100%;object-fit:cover;object-position:top}}
 </style>
 <section class="sec deep" id="growth">
   <div class="wrap">
@@ -352,7 +356,7 @@ img{max-width:100%;display:block}
       <div class="path">
         <b>많은 병원이 하는 방식</b>
         <ol><li>교육비 지원</li><li>단기 외부 교육</li><li>수료</li></ol>
-        <div class="cost"><span>교육비를 복지로 지원하는 병원도 있습니다</span><strong>치료사 1명에 연 30만 원</strong><cite>출처 · 교육비를 지원하는 한 병원의 사례</cite></div>
+        <div class="cost"><span>교육비를 복지로 지원하는 병원도 있습니다</span><strong>치료사 1명에 연 30만 원</strong><cite>출처 · 공개된 재활 의료기관 치료사 채용 공고의 복리후생 항목</cite></div>
         <p>지원은 했는데, 교육은 다녀온 날로 끝납니다.</p>
       </div>
       <div class="path on">
@@ -454,11 +458,11 @@ img{max-width:100%;display:block}
     <div class="wom">
       <div class="glass womc">
         <h3>입소문이 퍼지는 길</h3>
-        <svg viewBox="0 0 520 300" role="img" aria-label="그림: 보고서를 받은 환자 한 명에게서 가족, 같은 병실 보호자, 이웃과 지인으로 이야기가 퍼지고, 그중에서 다음 환자가 병원을 찾는다">
-          <g stroke="#7DD3FC" stroke-width="3" fill="none" stroke-linecap="round"><path d="M112 150C170 150 180 62 236 62"/><path d="M112 150H236"/><path d="M112 150C170 150 180 238 236 238"/><path d="M316 62C370 62 380 150 420 150" stroke-dasharray="2 9"/><path d="M316 150H420" stroke-dasharray="2 9"/><path d="M316 238C370 238 380 150 420 150" stroke-dasharray="2 9"/></g>
-          <circle cx="66" cy="150" r="48" fill="#0369A1"/><text x="66" y="145" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">보고서를</text><text x="66" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">받은 환자</text>
-          <g font-size="14" font-weight="700" fill="#075985" text-anchor="middle"><rect x="236" y="40" width="80" height="44" rx="22" fill="#E0F2FE"/><text x="276" y="67">가족</text><rect x="226" y="128" width="100" height="44" rx="22" fill="#E0F2FE"/><text x="276" y="155">병실 보호자</text><rect x="226" y="216" width="100" height="44" rx="22" fill="#E0F2FE"/><text x="276" y="243">이웃·지인</text></g>
-          <circle cx="462" cy="150" r="44" fill="#0B2A4A"/><text x="462" y="145" text-anchor="middle" font-size="15" font-weight="800" fill="#fff">다음</text><text x="462" y="165" text-anchor="middle" font-size="15" font-weight="800" fill="#7DD3FC">환자</text>
+        <svg viewBox="0 0 520 320" role="img" aria-label="그림: 보고서를 받은 환자 한 명에게서 가족, 같은 병실 보호자, 이웃과 지인으로 이야기가 퍼지고, 그중에서 다음 환자가 병원을 찾는다">
+          <g stroke="#7DD3FC" stroke-width="3.5" fill="none" stroke-linecap="round"><path d="M124 160C176 160 176 56 214 56"/><path d="M124 160H206"/><path d="M124 160C176 160 176 264 214 264"/><path d="M330 56C376 56 380 160 408 160" stroke-dasharray="2 10"/><path d="M338 160H408" stroke-dasharray="2 10"/><path d="M330 264C376 264 380 160 408 160" stroke-dasharray="2 10"/></g>
+          <circle cx="66" cy="160" r="60" fill="#0369A1"/><text x="66" y="153" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">보고서를</text><text x="66" y="178" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">받은 환자</text>
+          <g font-size="19" font-weight="800" fill="#075985" text-anchor="middle"><rect x="214" y="28" width="116" height="56" rx="28" fill="#E0F2FE"/><text x="272" y="63">가족</text><rect x="206" y="132" width="132" height="56" rx="28" fill="#E0F2FE"/><text x="272" y="167">병실 보호자</text><rect x="214" y="236" width="116" height="56" rx="28" fill="#E0F2FE"/><text x="272" y="271">이웃·지인</text></g>
+          <circle cx="462" cy="160" r="54" fill="#0B2A4A"/><text x="462" y="153" text-anchor="middle" font-size="19" font-weight="800" fill="#fff">다음</text><text x="462" y="178" text-anchor="middle" font-size="19" font-weight="800" fill="#7DD3FC">환자</text>
         </svg>
         <p>환자가 직접 읽고 보여 줄 수 있는 문서가 있으면, 병원 이야기는 더 구체적으로 전해집니다.</p>
       </div>
@@ -477,7 +481,7 @@ img{max-width:100%;display:block}
         <li><span>인터넷</span><i style="width:49.6%"></i><em>34.2%</em></li>
         <li><span>SNS</span><i style="width:13.9%"></i><em>9.6%</em></li>
       </ul>
-      <cite>보건복지부 2019 의료서비스경험조사 (뉴시스 2020-01-21 보도)</cite>
+      <cite>보건복지부 2019 의료서비스경험조사 (뉴시스 <span class="nb">2020-01-21</span> 보도)</cite>
     </div>
     <p class="ev3"><b>좋은 경험은 추천으로 이어집니다.</b> 입원 경험이 있는 성인 300명 조사에서 의료서비스, 병원 환경, 투약·치료 과정의 설명이 병원 추천 의도에 영향을 주었습니다. <small>출처: 이경숙 외, 병원경영학회지 22권 3호(2017)</small></p>
     <p class="punch">광고비 대신,<br><em>치료사의 땀으로 적은 보고서 한 장.</em><small>소개로 오는 환자에게는 광고비가 들지 않습니다.</small></p>
