@@ -98,6 +98,14 @@ img{max-width:100%;display:block}
 .paper img{width:100%;height:auto;border-radius:10px}
 .paper.back{position:absolute;top:64px;right:-10px;width:92%;transform:rotate(2.4deg);opacity:.9;z-index:0}
 .paper.front{z-index:1;width:95%}
+.shot{position:relative;display:block;border-radius:14px;overflow:hidden;box-shadow:0 2px 4px rgba(15,23,42,.1),0 24px 50px rgba(11,42,74,.28)}
+.shot img{width:100%;height:auto;display:block}
+.prints{display:grid;grid-template-columns:minmax(0,3.3fr) minmax(0,1fr);gap:14px;align-items:start}
+.shots{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.shots figure{margin:0}
+.shots .shot{border-radius:10px;box-shadow:0 8px 20px rgba(11,42,74,.22)}
+.shots figcaption{margin-top:5px;font-size:12.5px;font-weight:700;color:var(--accent-deep);text-align:center;white-space:nowrap}
+@media (max-width:900px){.prints{grid-template-columns:minmax(0,1fr)}.shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .phone{border-radius:26px;border:6px solid var(--navy);overflow:hidden;background:#fff;box-shadow:0 18px 40px rgba(11,42,74,.25)}
 .phone img{width:100%;height:auto}
 .crop{aspect-ratio:4/5;overflow:hidden}
@@ -125,11 +133,17 @@ img{max-width:100%;display:block}
       <p class="places">지금은 비공개 테스트 단계입니다.</p>
     </div>
     <div class="stage">
-      <p class="stage-tag"><b>실제 치료 보고서 출력 화면</b>리햅노트가 A4로 출력한 그대로입니다. 환자와 병원은 가상입니다.</p>
-      <div class="paper back" aria-hidden="true"><img src="report-2.webp" alt="" width="1240" height="1754" loading="lazy"></div>
-      <a class="paper front" href="#report" aria-label="보고서 크게 보기">
-        <img src="report-1.webp" width="1240" height="1833" alt="리햅노트가 출력한 환자용 퇴원 보고서 첫 장. 병원 이름과 로고, 평가 점수의 입원 때와 퇴원 때 비교, 치료 목표, 평가 결과 비교표, 전후 비교 그래프가 들어 있다.">
+      <p class="stage-tag"><b>실제로 인쇄한 치료 보고서</b>리햅노트로 만든 보고서를 A4에 인쇄해 찍은 사진입니다. 환자와 병원은 가상입니다.</p>
+      <div class="prints">
+      <a class="shot main" href="#report" aria-label="보고서 자세히 보기">
+        <img src="print-1.webp" width="1200" height="1600" alt="A4에 인쇄한 환자용 퇴원 보고서 1쪽 사진. 이번 기간 한눈에 보기, 치료 목표, 평가 결과 비교표, 전후 비교 그래프가 들어 있다.">
       </a>
+      <div class="shots">
+        <figure><a class="shot" href="#report"><img src="print-2-s.webp" width="480" height="640" loading="lazy" alt="인쇄한 보고서 2쪽 사진: 치료 경과와 달라진 점"></a><figcaption>2쪽. 경과</figcaption></figure>
+        <figure><a class="shot" href="#report"><img src="print-3-s.webp" width="480" height="640" loading="lazy" alt="인쇄한 보고서 3쪽 사진: 아픈 곳의 변화를 보여 주는 몸 그림"></a><figcaption>3쪽. 아픈 곳</figcaption></figure>
+        <figure><a class="shot" href="#report"><img src="print-4-s.webp" width="480" height="640" loading="lazy" alt="인쇄한 보고서 4쪽 사진: 집에서 하는 운동과 주의할 점"></a><figcaption>4쪽. 집에서</figcaption></figure>
+      </div>
+      </div>
     </div>
   </div>
 </section>
